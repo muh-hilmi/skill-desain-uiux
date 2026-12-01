@@ -50,3 +50,5 @@ Pertanyaan pemilih: usia dan kebiasaan pengguna, tempat memakai, suasana yang di
 **Gerak** menjawab aksi: pemicu, aturan, umpan balik, akhir. Singkat, konsisten, hormati `prefers-reduced-motion`.
 
 **Empat kesalahan umum:** terlalu ramai, terlalu banyak huruf, warna tak selaras, kontras kurang.
+
+**Cantik bukan bukti.** Perombakan yang lebih segar tetapi lebih lambat dipahami membuat pengguna lama pindah. Sebelum mengganti yang sudah akrab, bandingkan waktu tugas lama dan baru.

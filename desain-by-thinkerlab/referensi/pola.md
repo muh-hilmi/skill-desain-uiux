@@ -27,3 +27,13 @@
 **Dasbor:** pertanyaan dulu, lalu angka; bandingkan dengan target atau periode lalu; grafik untuk pola, tabel untuk nilai persis.
 
 **Jangan janji lebih:** label menu "Terbaru" harus berisi yang terbaru. Salah label menurunkan kepercayaan lebih cepat daripada tampilan biasa.
+
+**Pilihan dan kendali:** beri pilihan yang berarti (kapan, lewat mana, tingkat apa) dengan bawaan yang masuk akal. Pilihan palsu atau terlalu banyak malah membebani.
+
+**Personalisasi:** hanya dari perilaku atau pilihan yang diketahui pengguna; jelaskan kenapa muncul, bisa dimatikan. Pengguna baru dan lama boleh mendapat urutan berbeda; letak aksi utama tetap.
+
+**Sekali sentuh:** untuk tugas berulang dengan data tersimpan. Wajib ada ringkasan singkat dan waktu membatalkan bila menyangkut uang.
+
+**Bento dan kartu:** hanya bila isi memang berbeda bobot. Ukuran petak mengikuti kepentingan; urutan baca tetap jelas saat ditumpuk di HP.
+
+**Layar ruang (AR/VR):** kedalaman menandai kepentingan, sasaran besar, gerak tubuh sedikit, teks tetap di jarak nyaman, selalu ada jalan keluar. Jangan menutup pandangan sekitar.

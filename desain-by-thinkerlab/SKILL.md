@@ -14,15 +14,17 @@ Berhenti dan minta persetujuan sesudah langkah 3, 5, dan 8. Satu layar yang bena
 ## Jalur singkat
 | Permintaan | Kerjakan | Baca |
 | --- | --- | --- |
-| Produk atau fitur baru | 1–9 | alur, visual, pola |
+| Produk atau fitur baru | 1–9 | riset-uji, alur, visual, pola |
 | Rombak layar yang ada | audit dulu, lalu 3–8 | audit, pola |
 | Perbaikan kecil (satu komponen) | 7–8 saja | pola |
 | Landing page, daftar, checkout | 1–8 + angka awal | konversi, etika |
 | Kebiasaan, retensi, gamifikasi | 1–3 dulu | perilaku, etika |
 | Design system, token | inventaris dulu | design-system |
+| Riset atau uji pengguna | 1–3, 8 | riset-uji |
+| Presentasi, studi kasus, portofolio | setelah 8 | presentasi |
 | Kritik atau audit | 8 | audit, etika |
 
-Berkas: [alur](referensi/alur.md), [visual](referensi/visual.md), [pola](referensi/pola.md), [perilaku](referensi/perilaku.md), [konversi](referensi/konversi.md), [design-system](referensi/design-system.md), [etika](referensi/etika.md), [audit](referensi/audit.md). Buka yang perlu saja.
+Berkas: [riset-uji](referensi/riset-uji.md), [alur](referensi/alur.md), [visual](referensi/visual.md), [pola](referensi/pola.md), [perilaku](referensi/perilaku.md), [konversi](referensi/konversi.md), [design-system](referensi/design-system.md), [etika](referensi/etika.md), [audit](referensi/audit.md), [presentasi](referensi/presentasi.md). Buka yang perlu saja.
 
 ## 1. Riset
 Cari siapa yang benar-benar memakai dan apa yang paling sering dikerjakan: produk yang ada, kode dan menu asli, log (perangkat, titik putus), keluhan, pesaing. Pisahkan fakta, dugaan, dan contoh. Kalau layar yang ada tidak bisa dilihat, minta tangkapannya; jangan mengarang menu.

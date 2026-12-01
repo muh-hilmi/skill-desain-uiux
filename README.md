@@ -1,6 +1,6 @@
 # desain-by-thinkerlab
 
-Skill Claude Code berbahasa Indonesia untuk mendesain dan mengaudit UI/UX produk digital apa pun: riset, alur, tiga konsep kasar, arah visual, uji, dan audit, plus rujukan pola, perilaku, konversi, design system, dan etika.
+Skill Claude Code berbahasa Indonesia untuk mendesain dan mengaudit UI/UX produk digital apa pun: riset, alur, tiga konsep kasar, arah visual, uji, dan audit, plus rujukan riset, pola, perilaku, konversi, design system, etika, dan presentasi.
 
 **Tidak resmi.** Nama ini merujuk sumber gagasannya; repo ini tidak dibuat, didukung, atau berafiliasi dengan Thinker Lab / Thinker Academy.
 
