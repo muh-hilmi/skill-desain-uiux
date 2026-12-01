@@ -24,7 +24,7 @@ Berhenti dan minta persetujuan sesudah langkah 3, 5, dan 8. Satu layar yang bena
 | Presentasi, studi kasus, portofolio | setelah 8 | presentasi |
 | Kritik atau audit | 8 | audit, etika |
 
-Berkas: [riset-uji](referensi/riset-uji.md), [alur](referensi/alur.md), [visual](referensi/visual.md), [pola](referensi/pola.md), [perilaku](referensi/perilaku.md), [konversi](referensi/konversi.md), [design-system](referensi/design-system.md), [etika](referensi/etika.md), [audit](referensi/audit.md), [presentasi](referensi/presentasi.md). Buka yang perlu saja.
+Berkas: [riset-uji](referensi/riset-uji.md), [alur](referensi/alur.md), [visual](referensi/visual.md), [pola](referensi/pola.md), [perilaku](referensi/perilaku.md), [konversi](referensi/konversi.md), [design-system](referensi/design-system.md), [etika](referensi/etika.md), [audit](referensi/audit.md), [presentasi](referensi/presentasi.md), [contoh](referensi/contoh.md). Buka yang perlu saja.
 
 ## 1. Riset
 Cari siapa yang benar-benar memakai dan apa yang paling sering dikerjakan: produk yang ada, kode dan menu asli, log (perangkat, titik putus), keluhan, pesaing. Pisahkan fakta, dugaan, dan contoh. Kalau layar yang ada tidak bisa dilihat, minta tangkapannya; jangan mengarang menu.
@@ -48,6 +48,7 @@ Baru sekarang. Lihat 3–5 acuan **nyata**; catat yang diamati, ditiru, dan diub
 - Satu fokus, satu aksi utama. Tombol menyebut hasil.
 - Setiap elemen punya alasan satu kalimat. Tidak bisa dijelaskan = buang.
 - Isi asli atau contoh yang berantakan seperti asli, diberi tanda contoh.
+- Lihat [contoh](referensi/contoh.md) yang mirip, termasuk gambarnya, sebelum dan sesudah menggambar.
 - Keadaan: kosong, memuat, salah, berhasil, data panjang, tanpa hak akses, luring.
 
 ## 8. Uji dan audit
